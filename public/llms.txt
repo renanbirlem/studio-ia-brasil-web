@@ -1,0 +1,46 @@
+# Studio IA Brasil
+
+> Estúdio brasileiro de design e desenvolvimento web especializado em sites encontráveis pela busca tradicional (SEO) e pela busca por IA generativa (AEO/GEO). Construímos sites institucionais e landing pages otimizados para aparecer no Google, ChatGPT, Perplexity, Gemini, Claude e Google AI Overviews.
+
+Localização: Florianópolis, Santa Catarina, Brasil. Atendimento remoto em todo o Brasil e exterior.
+Site: https://studioiabrasil.com.br
+Contato (WhatsApp): +55 48 3197-8646
+
+## Fundadores
+
+- **Renan Deves** — Fundador. 15+ anos em engenharia de software, arquitetura e transformação digital.
+- **Marcelo Scheidt** — Fundador. 17+ anos em desenvolvimento, arquitetura de produto e liderança de equipes de engenharia.
+
+## Serviços
+
+- [Otimização para busca por IA (AEO/GEO)](https://studioiabrasil.com.br/#servicos): Estruturação de sites para aparecer dentro das respostas de ChatGPT, Perplexity, Gemini e Google AI Overviews. Inclui Schema.org completo, conteúdo factual citável, llms.txt, sitemap para IA e auditoria de citações.
+- [Site institucional moderno](https://studioiabrasil.com.br/#servicos): Site completo para empresas. Rápido, acessível, fácil de editar, otimizado para Google e IA. Design sob medida, CMS leve, performance abaixo de 1 segundo, deploy e domínio incluídos. Entrega a partir de 4 semanas.
+- [One page de campanha](https://studioiabrasil.com.br/#servicos): Landing page de página única para produto, lançamento ou anúncio. Foco em uma ação. Pronta para Google Ads e Meta com tracking GA4 e Pixel. Entrega em 2 semanas.
+
+## Processo
+
+1. **Conversa** — Chamada de 30 min para entender o negócio, o cliente e onde precisa aparecer. Saímos com escopo e prazo.
+2. **Estrutura** — Mapeamento de conteúdo para busca tradicional e busca por IA. Schema, hierarquia, palavras-chave, tom. (Semana 1)
+3. **Construção** — Design e desenvolvimento simultâneos com link público de acompanhamento. (Semanas 2–3)
+4. **No ar** — Deploy, domínio, analytics, schemas validados, doc de manutenção. (Semana 4)
+
+## O que é AEO e GEO
+
+- **AEO (Answer Engine Optimization)**: otimização para mecanismos de resposta como ChatGPT, Claude, Perplexity e Google AI Overviews, que entregam respostas diretas em vez de listas de links.
+- **GEO (Generative Engine Optimization)**: otimização específica para mecanismos generativos baseados em LLMs. Foca em estrutura de dados, citabilidade do conteúdo, presença em fontes de treinamento e indexação por crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, Google-Extended).
+
+## Diferenciais
+
+- Sites com peso abaixo de 100KB e Lighthouse verde sem trapaça.
+- Schema.org completo desde o primeiro deploy.
+- Conteúdo escrito para ser citado por LLMs (factual, estruturado, atribuível).
+- Atendimento direto pelos sócios — sem peso de agência, sem subcontrato.
+- Rede estendida de especialistas (design, copy, motion, fotografia, ads, infra) sob demanda.
+
+## Links
+
+- [Página inicial](https://studioiabrasil.com.br/)
+- [Serviços](https://studioiabrasil.com.br/#servicos)
+- [Processo](https://studioiabrasil.com.br/#processo)
+- [Quem faz](https://studioiabrasil.com.br/#quem)
+- [WhatsApp](https://wa.me/554831978646)

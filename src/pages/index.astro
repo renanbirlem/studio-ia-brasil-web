@@ -11,8 +11,38 @@ const wppHref = (text: string) =>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Studio IA Brasil — Sites encontráveis pela busca e pela IA</title>
-<meta name="description" content="Sites institucionais e landing pages otimizados para Google e para a busca por IA (AEO/GEO). Florianópolis/SC. studioiabrasil.com.br" />
-<link rel="canonical" href="https://studioiabrasil.com.br" />
+<meta name="description" content="Studio IA Brasil constrói sites institucionais e landing pages otimizados para Google e para busca por IA (AEO/GEO/SEO). Aparecemos no ChatGPT, Perplexity, Gemini e Google AI Overviews. Florianópolis/SC." />
+<link rel="canonical" href="https://studioiabrasil.com.br/" />
+
+<meta name="author" content="Studio IA Brasil" />
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+<meta name="googlebot" content="index,follow" />
+<meta name="keywords" content="AEO, GEO, SEO, otimização para IA, busca por IA, ChatGPT SEO, Perplexity SEO, Google AI Overviews, sites institucionais, landing page, Florianópolis, agência web, generative engine optimization, answer engine optimization, schema.org, llms.txt" />
+<meta name="theme-color" content="#0E2A1A" />
+<meta name="geo.region" content="BR-SC" />
+<meta name="geo.placename" content="Florianópolis" />
+<meta name="geo.position" content="-27.5954;-48.5480" />
+<meta name="ICBM" content="-27.5954, -48.5480" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Studio IA Brasil" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:url" content="https://studioiabrasil.com.br/" />
+<meta property="og:title" content="Studio IA Brasil — Sites encontráveis pela busca e pela IA" />
+<meta property="og:description" content="Sites institucionais e landing pages otimizados para Google e para busca por IA (AEO/GEO/SEO). Aparecemos no ChatGPT, Perplexity, Gemini e Google AI Overviews." />
+<meta property="og:image" content="https://studioiabrasil.com.br/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Studio IA Brasil — Sites encontráveis pela busca e pela IA" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Studio IA Brasil — Sites encontráveis pela busca e pela IA" />
+<meta name="twitter:description" content="Sites institucionais e landing pages otimizados para Google e para busca por IA (AEO/GEO/SEO)." />
+<meta name="twitter:image" content="https://studioiabrasil.com.br/og-image.png" />
+
+<link rel="alternate" type="application/rss+xml" title="Studio IA Brasil" href="https://studioiabrasil.com.br/sitemap-index.xml" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -445,6 +475,53 @@ const wppHref = (text: string) =>
   /* Animated S — subtle pulse */
   @keyframes pulse-s { 0%,100% { transform: scale(1); } 50% { transform: scale(1.04); } }
   .hero .s-wrap svg { animation: pulse-s 4s ease-in-out infinite; }
+
+  /* FAQ */
+  .faq { display: grid; gap: 12px; margin-top: 8px; }
+  .faq details {
+    border: 1px solid var(--rule);
+    background: rgba(255,255,255,0.02);
+    border-radius: 4px;
+    padding: 0;
+    transition: border-color .2s ease;
+  }
+  .faq details[open] { border-color: var(--lime); background: rgba(196,237,94,0.04); }
+  .faq summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 22px 24px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--cream);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: '+';
+    font-family: 'Departure Mono', monospace;
+    font-size: 22px;
+    color: var(--lime);
+    line-height: 1;
+    flex-shrink: 0;
+    transition: transform .2s ease;
+  }
+  .faq details[open] summary::after { content: '−'; }
+  .faq .faq-body {
+    padding: 0 24px 22px 24px;
+    color: rgba(221,234,196,0.78);
+    font-size: 15.5px;
+    line-height: 1.65;
+  }
+  .faq .faq-body p + p { margin-top: 10px; }
+  @media (max-width: 480px) {
+    .faq summary { padding: 18px 18px; font-size: 16px; }
+    .faq .faq-body { padding: 0 18px 18px 18px; font-size: 15px; }
+  }
 </style>
 </head>
 <body>
@@ -731,6 +808,78 @@ const wppHref = (text: string) =>
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="num">04 — PERGUNTAS FREQUENTES</div>
+        <h2>Dúvidas que<br/>todo mundo tem.</h2>
+        <p class="lede">Respostas diretas. Sem rodeio de agência.</p>
+      </div>
+
+      <div class="faq reveal">
+        <details>
+          <summary>O que é AEO e GEO, e qual a diferença pra SEO?</summary>
+          <div class="faq-body">
+            <p><strong>SEO</strong> (Search Engine Optimization) é a otimização tradicional para buscadores como Google e Bing, focada em ranquear nos 10 links azuis.</p>
+            <p><strong>AEO</strong> (Answer Engine Optimization) otimiza pra mecanismos de resposta como ChatGPT, Perplexity e Google AI Overviews, que entregam respostas diretas em vez de listas.</p>
+            <p><strong>GEO</strong> (Generative Engine Optimization) é a otimização específica pra mecanismos generativos baseados em LLMs. Foca em estrutura de dados, citabilidade do conteúdo e indexação por crawlers de IA como GPTBot, ClaudeBot e PerplexityBot.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Como meu site aparece dentro do ChatGPT, Perplexity ou Google AI Overviews?</summary>
+          <div class="faq-body">
+            <p>Pra ser citado por LLMs, o site precisa ser tecnicamente acessível aos crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, Google-Extended), ter dados estruturados completos via Schema.org, e oferecer conteúdo factual e atribuível.</p>
+            <p>Implementamos robots.txt liberando os crawlers certos, llms.txt em formato markdown limpo, JSON-LD com Organization, Service e FAQPage, além de hierarquia semântica e copy escrita pra ser citada — não só lida.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Quanto tempo leva pra entregar um site?</summary>
+          <div class="faq-body">
+            <p>Landing page de campanha: 2 semanas. Site institucional completo: a partir de 4 semanas. O processo tem 4 etapas — conversa inicial, estrutura, construção e go-live — sem reunião de status semanal nem briefing infinito.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Vocês atendem fora de Florianópolis?</summary>
+          <div class="faq-body">
+            <p>Sim. Somos baseados em Florianópolis/SC, mas atendemos clientes em todo o Brasil e no exterior de forma 100% remota. Reuniões por chamada, acompanhamento por link público.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Quanto custa um site no Studio IA Brasil?</summary>
+          <div class="faq-body">
+            <p>O investimento depende do escopo: landing page de campanha, site institucional completo ou pacote recorrente de otimização para IA. Conversamos por 30 minutos pra entender o projeto e fechamos escopo e orçamento na sequência. Fale no <a href={wppHref('Olá, gostaria de um orçamento — studioiabrasil.com.br')} target="_blank" rel="noopener" style="color: var(--lime); text-decoration: underline;">WhatsApp</a>.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Quem faz o trabalho? Tem subcontrato?</summary>
+          <div class="faq-body">
+            <p>Cada projeto é feito a quatro mãos pelos sócios Renan Deves e Marcelo Scheidt, com mais de 30 anos somados em engenharia de software, arquitetura e produto. Quando o projeto pede, acionamos uma rede de especialistas (design, copy, motion, fotografia, ads, infra) — sem peso de agência, sem terceirização opaca.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Vocês entregam o código? Posso editar o site depois?</summary>
+          <div class="faq-body">
+            <p>Sim. Você fica com o código, com o domínio em sua conta, com analytics ativo e com um documento de manutenção. Sites institucionais usam um CMS leve para edição direta. Se preferir, ficamos disponíveis em pacote recorrente de manutenção e otimização.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Vocês fazem Google Ads e Meta Ads junto?</summary>
+          <div class="faq-body">
+            <p>Não somos uma agência de mídia, mas entregamos a landing page com tracking GA4 e Pixel da Meta configurados, eventos prontos e estrutura preparada para testes A/B. Quando o cliente precisa de mídia paga, acionamos um parceiro estratégico da nossa rede.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA -->
   <section style="border-bottom: 0;">
     <div class="container">
@@ -772,6 +921,7 @@ const wppHref = (text: string) =>
         <h5>Estúdio</h5>
         <a href="#processo">Processo</a>
         <a href="#quem">Quem faz</a>
+        <a href="#faq">FAQ</a>
         <a href="#" aria-label="Em construção">Manifesto</a>
       </div>
       <div class="footer-col">
@@ -834,6 +984,213 @@ const wppHref = (text: string) =>
     }
   });
 </script>
+
+<!-- Structured Data: Organization + LocalBusiness -->
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "ProfessionalService", "LocalBusiness"],
+      "@id": "https://studioiabrasil.com.br/#organization",
+      "name": "Studio IA Brasil",
+      "alternateName": ["Studio IA", "studioiabrasil"],
+      "url": "https://studioiabrasil.com.br/",
+      "description": "Estúdio brasileiro de design e desenvolvimento web especializado em sites encontráveis pela busca tradicional (SEO) e pela busca por IA generativa (AEO/GEO). Construímos sites institucionais e landing pages otimizados para Google, ChatGPT, Perplexity, Gemini e Google AI Overviews.",
+      "slogan": "Sites encontráveis pelo Google e pela busca por IA",
+      "image": "https://studioiabrasil.com.br/og-image.png",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://studioiabrasil.com.br/og-image.png"
+      },
+      "telephone": "+55-48-3197-8646",
+      "email": "oi@studioiabrasil.com.br",
+      "priceRange": "$$",
+      "areaServed": [
+        { "@type": "Country", "name": "Brasil" },
+        { "@type": "Place", "name": "Global (atendimento remoto)" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Florianópolis",
+        "addressRegion": "SC",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -27.5954,
+        "longitude": -48.5480
+      },
+      "founder": [
+        { "@id": "https://studioiabrasil.com.br/#renan-deves" },
+        { "@id": "https://studioiabrasil.com.br/#marcelo-scheidt" }
+      ],
+      "knowsAbout": [
+        "Generative Engine Optimization",
+        "Answer Engine Optimization",
+        "Search Engine Optimization",
+        "Schema.org",
+        "Web Development",
+        "Astro",
+        "Landing Pages",
+        "Sites Institucionais",
+        "ChatGPT SEO",
+        "Perplexity SEO",
+        "Google AI Overviews"
+      ],
+      "sameAs": [
+        "https://wa.me/554831978646"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55-48-3197-8646",
+        "contactType": "sales",
+        "areaServed": "BR",
+        "availableLanguage": ["Portuguese", "English"]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://studioiabrasil.com.br/#website",
+      "url": "https://studioiabrasil.com.br/",
+      "name": "Studio IA Brasil",
+      "description": "Sites encontráveis pelo Google e pela busca por IA",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://studioiabrasil.com.br/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://studioiabrasil.com.br/#webpage",
+      "url": "https://studioiabrasil.com.br/",
+      "name": "Studio IA Brasil — Sites encontráveis pela busca e pela IA",
+      "description": "Sites institucionais e landing pages otimizados para Google e para busca por IA (AEO/GEO/SEO).",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://studioiabrasil.com.br/#website" },
+      "about": { "@id": "https://studioiabrasil.com.br/#organization" },
+      "primaryImageOfPage": "https://studioiabrasil.com.br/og-image.png"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://studioiabrasil.com.br/#renan-deves",
+      "name": "Renan Deves",
+      "jobTitle": "Fundador",
+      "worksFor": { "@id": "https://studioiabrasil.com.br/#organization" },
+      "image": "https://studioiabrasil.com.br/assets/renan-duotone.png",
+      "description": "15+ anos em engenharia de software, arquitetura e transformação digital — sempre conectando profundidade técnica à solução prática de problemas de negócio."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://studioiabrasil.com.br/#marcelo-scheidt",
+      "name": "Marcelo Scheidt",
+      "jobTitle": "Fundador",
+      "worksFor": { "@id": "https://studioiabrasil.com.br/#organization" },
+      "image": "https://studioiabrasil.com.br/assets/marcelo-duotone.png",
+      "description": "17+ anos em desenvolvimento, arquitetura de produto e liderança de equipes de engenharia — conectando visão de produto e execução técnica."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://studioiabrasil.com.br/#service-aeo-geo",
+      "name": "Otimização para busca por IA (AEO/GEO)",
+      "serviceType": "Generative Engine Optimization",
+      "provider": { "@id": "https://studioiabrasil.com.br/#organization" },
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "description": "Estruturamos seu site pra aparecer dentro das respostas do ChatGPT, Perplexity, Gemini e Google AI Overviews. Inclui Schema.org completo, conteúdo factual citável, llms.txt, sitemap para IA e auditoria de citações.",
+      "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "BRL" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://studioiabrasil.com.br/#service-site-institucional",
+      "name": "Site institucional moderno",
+      "serviceType": "Web Development",
+      "provider": { "@id": "https://studioiabrasil.com.br/#organization" },
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "description": "Site completo para empresas. Rápido, acessível, fácil de editar, otimizado para Google e IA. Design sob medida, CMS leve, performance abaixo de 1 segundo, deploy e domínio incluídos. Entrega a partir de 4 semanas.",
+      "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "BRL" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://studioiabrasil.com.br/#service-landing-page",
+      "name": "One page de campanha",
+      "serviceType": "Landing Page Development",
+      "provider": { "@id": "https://studioiabrasil.com.br/#organization" },
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "description": "Landing page de página única para produto, lançamento ou anúncio. Foco em uma ação. Pronta para Google Ads e Meta com tracking GA4 e Pixel. Entrega em 2 semanas.",
+      "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "BRL" }
+    }
+  ]
+})}></script>
+
+<!-- Structured Data: FAQPage -->
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://studioiabrasil.com.br/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é AEO e GEO, e qual a diferença pra SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SEO (Search Engine Optimization) é a otimização tradicional para buscadores como Google e Bing, focada em ranquear nos 10 links azuis. AEO (Answer Engine Optimization) otimiza para mecanismos de resposta como ChatGPT, Perplexity e Google AI Overviews, que entregam respostas diretas em vez de listas. GEO (Generative Engine Optimization) é a otimização específica para mecanismos generativos baseados em LLMs, focada em estrutura de dados, citabilidade do conteúdo e indexação por crawlers de IA como GPTBot, ClaudeBot e PerplexityBot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como meu site aparece dentro do ChatGPT, Perplexity ou Google AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para ser citado por LLMs, o site precisa ser tecnicamente acessível aos crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, Google-Extended), ter dados estruturados completos via Schema.org, e oferecer conteúdo factual e atribuível. Implementamos robots.txt liberando os crawlers certos, llms.txt em formato markdown limpo, JSON-LD com Organization, Service e FAQPage, além de hierarquia semântica e copy escrita pra ser citada — não só lida."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto tempo leva pra entregar um site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Landing page de campanha: 2 semanas. Site institucional completo: a partir de 4 semanas. O processo tem 4 etapas — conversa inicial, estrutura, construção e go-live — sem reunião de status semanal nem briefing infinito."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês atendem fora de Florianópolis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Somos baseados em Florianópolis/SC, mas atendemos clientes em todo o Brasil e no exterior de forma 100% remota. Reuniões por chamada, acompanhamento por link público."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto custa um site no Studio IA Brasil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O investimento depende do escopo: landing page de campanha, site institucional completo ou pacote recorrente de otimização para IA. Conversamos por 30 minutos pra entender o projeto e fechamos escopo e orçamento na sequência."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem faz o trabalho? Tem subcontrato?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cada projeto é feito a quatro mãos pelos sócios Renan Deves e Marcelo Scheidt, com mais de 30 anos somados em engenharia de software, arquitetura e produto. Quando o projeto pede, acionamos uma rede de especialistas (design, copy, motion, fotografia, ads, infra) — sem peso de agência, sem terceirização opaca."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês entregam o código? Posso editar o site depois?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Você fica com o código, com o domínio em sua conta, com analytics ativo e com um documento de manutenção. Sites institucionais usam um CMS leve para edição direta. Se preferir, ficamos disponíveis em pacote recorrente de manutenção e otimização."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês fazem Google Ads e Meta Ads junto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não somos uma agência de mídia, mas entregamos a landing page com tracking GA4 e Pixel da Meta configurados, eventos prontos e estrutura preparada para testes A/B. Quando o cliente precisa de mídia paga, acionamos um parceiro estratégico da nossa rede."
+      }
+    }
+  ]
+})}></script>
 
 <Analytics />
 </body>
