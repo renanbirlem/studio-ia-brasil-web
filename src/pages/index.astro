@@ -57,6 +57,7 @@ const wppHref = (text: string) =>
     mix-blend-mode: multiply; opacity: 0.5;
   }
 
+  html, body { overflow-x: clip; }
   .container { max-width: 1240px; margin: 0 auto; padding: 0 40px; }
   @media (max-width: 720px) { .container { padding: 0 20px; } }
 
@@ -68,11 +69,12 @@ const wppHref = (text: string) =>
   }
   .topbar-inner {
     display: flex; justify-content: space-between; align-items: center;
-    padding: 14px 0; gap: 16px;
+    padding: 14px 0; gap: 16px; min-width: 0;
   }
+  .topbar-inner > * { min-width: 0; }
   @media (max-width: 480px) {
-    .topbar-inner { flex-wrap: nowrap; }
-    .brand { font-size: 11px; }
+    .topbar-inner { flex-wrap: nowrap; gap: 10px; }
+    .brand { font-size: 10px; letter-spacing: 0.02em; }
     .btn-wpp { padding: 8px 10px; font-size: 10px; }
   }
   .topbar .lhs { display: flex; align-items: center; gap: 12px; }
@@ -111,11 +113,13 @@ const wppHref = (text: string) =>
     margin: 16px 0 24px;
     font-family: "Space Grotesk", sans-serif;
     font-weight: 700;
-    font-size: clamp(40px, 6.6vw, 88px);
+    font-size: clamp(32px, 6.6vw, 88px);
     line-height: 1.02;
     color: var(--lime-soft);
     letter-spacing: -0.025em;
     text-wrap: balance;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
   .hero h1 em { font-style: normal; color: var(--lime); font-family: "Silkscreen", monospace; font-weight: 700; font-size: 0.86em; letter-spacing: 0.01em; vertical-align: 0.04em; }
   .hero .eyebrow {
@@ -368,10 +372,13 @@ const wppHref = (text: string) =>
     border-top: 4px solid var(--lime);
   }
   .footer-grid {
-    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px;
+    display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 32px;
     margin-bottom: 48px;
   }
-  @media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 720px) {
+    .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+    .footer-brand { grid-column: 1 / -1; }
+  }
   .footer-col h5 {
     font-family: "Silkscreen", monospace; font-size: 11px; color: var(--lime);
     margin: 0 0 14px; text-transform: uppercase; letter-spacing: 0.06em;
@@ -380,10 +387,14 @@ const wppHref = (text: string) =>
     display: block; font-family: "Space Grotesk", sans-serif; font-size: 14px;
     color: var(--lime-soft); opacity: 0.78; margin-bottom: 6px;
   }
+  @media (max-width: 720px) {
+    .footer-col a, .footer-col span { overflow-wrap: anywhere; }
+  }
   .footer-col a:hover { opacity: 1; color: var(--lime); }
   .footer-brand .big {
-    font-family: "Silkscreen", monospace; font-size: 24px; color: var(--lime);
+    font-family: "Silkscreen", monospace; font-size: clamp(18px, 5vw, 24px); color: var(--lime);
     text-transform: uppercase; margin-bottom: 12px; display: flex; align-items: center; gap: 12px;
+    flex-wrap: wrap;
   }
   .footer-brand p {
     font-family: "Space Grotesk", sans-serif; font-size: 14px; color: var(--lime-soft);

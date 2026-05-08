@@ -20,3 +20,8 @@ pnpm-debug.log*
 .vscode/
 .idea/
 .DS_Store
+
+# playwright screenshots / artifacts
+.playwright-mcp/
+*.png
+!public/**/*.png
