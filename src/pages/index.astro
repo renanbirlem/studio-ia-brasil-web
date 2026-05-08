@@ -1,4 +1,6 @@
 ---
+import Analytics from '@vercel/analytics/astro';
+
 const wppNumber = '554831978646';
 const wppHref = (text: string) =>
   `https://wa.me/${wppNumber}?text=${encodeURIComponent(text)}`;
@@ -833,5 +835,6 @@ const wppHref = (text: string) =>
   });
 </script>
 
+<Analytics />
 </body>
 </html>
